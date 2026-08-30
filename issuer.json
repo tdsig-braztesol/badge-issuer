@@ -1,0 +1,9 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Issuer",
+  "id": "https://SEU-USUARIO.github.io/braztesol-badges/issuer.json",
+  "name": "BRAZ-TESOL",
+  "url": "https://braztesol.org.br",
+  "email": "contato@braztesol.org.br",
+  "description": "BRAZ-TESOL — the Brazilian association of teachers of English to speakers of other languages."
+}

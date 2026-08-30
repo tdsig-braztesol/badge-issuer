@@ -1,0 +1,17 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "BadgeClass",
+  "id": "https://SEU-USUARIO.github.io/braztesol-badges/badges/exemplo-teste/badge.json",
+  "name": "Exemplo — Badge de Teste",
+  "description": "Badge de demonstração do sistema.",
+  "image": "https://SEU-USUARIO.github.io/braztesol-badges/badges/exemplo-teste/image.png",
+  "criteria": {
+    "narrative": "Nenhum — apenas demonstração."
+  },
+  "issuer": "https://SEU-USUARIO.github.io/braztesol-badges/issuer.json",
+  "tags": [
+    "ELT",
+    "CPD",
+    "BRAZ-TESOL"
+  ]
+}

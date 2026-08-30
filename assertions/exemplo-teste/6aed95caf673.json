@@ -1,0 +1,17 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Assertion",
+  "id": "https://SEU-USUARIO.github.io/braztesol-badges/assertions/exemplo-teste/6aed95caf673.json",
+  "recipient": {
+    "type": "email",
+    "hashed": true,
+    "salt": "TROQUE-ESTE-SALT-POR-UMA-STRING-ALEATORIA-LONGA",
+    "identity": "sha256$fb8fbff68cf623d57413958fb6711bd7a81c77a8746cd79700855da84f26803b"
+  },
+  "badge": "https://SEU-USUARIO.github.io/braztesol-badges/badges/exemplo-teste/badge.json",
+  "verification": {
+    "type": "hosted"
+  },
+  "issuedOn": "2026-08-30T12:00:00+00:00",
+  "image": "https://SEU-USUARIO.github.io/braztesol-badges/issued/exemplo-teste/6aed95caf673.png"
+}

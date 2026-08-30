@@ -1,0 +1,3 @@
+name,email,claim_url,assertion_url,baked_png_url
+Maria Souza,maria@example.com,https://SEU-USUARIO.github.io/braztesol-badges/claims/exemplo-teste/4f13b3eb5df4.html,https://SEU-USUARIO.github.io/braztesol-badges/assertions/exemplo-teste/4f13b3eb5df4.json,https://SEU-USUARIO.github.io/braztesol-badges/issued/exemplo-teste/4f13b3eb5df4.png
+João Pereira,joao@example.com,https://SEU-USUARIO.github.io/braztesol-badges/claims/exemplo-teste/6aed95caf673.html,https://SEU-USUARIO.github.io/braztesol-badges/assertions/exemplo-teste/6aed95caf673.json,https://SEU-USUARIO.github.io/braztesol-badges/issued/exemplo-teste/6aed95caf673.png

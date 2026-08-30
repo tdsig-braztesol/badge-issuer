@@ -1,0 +1,12 @@
+{
+  "base_url": "https://SEU-USUARIO.github.io/braztesol-badges",
+  "issuer": {
+    "name": "BRAZ-TESOL",
+    "url": "https://braztesol.org.br",
+    "email": "contato@braztesol.org.br",
+    "description": "BRAZ-TESOL — the Brazilian association of teachers of English to speakers of other languages."
+  },
+  "salt": "TROQUE-ESTE-SALT-POR-UMA-STRING-ALEATORIA-LONGA",
+  "accent_color": "#00695C",
+  "linkedin_organization_id": ""
+}
